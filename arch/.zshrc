@@ -26,6 +26,11 @@ compinit
 
 export PATH="$HOME/bin:$PATH:/usr/share/dotnet/:/home/gus/.local/bin:/usr/share/lua/bin:/usr/local/bin/lein:/home/gus/.dotnet/tools:$HOME/go/bin"
 
+# Android SDK (installed by Android Studio)
+export ANDROID_HOME="$HOME/Android/Sdk"
+export PATH="$PATH:$ANDROID_HOME/emulator:$ANDROID_HOME/platform-tools"
+export JAVA_HOME="/opt/android-studio/jbr"
+
 alias ls='ls --color=auto'
 alias ll='ls -l'
 alias la='ls -Al'
