@@ -31,6 +31,9 @@ export ANDROID_HOME="$HOME/Android/Sdk"
 export PATH="$PATH:$ANDROID_HOME/emulator:$ANDROID_HOME/platform-tools"
 export JAVA_HOME="/opt/android-studio/jbr"
 
+export EDITOR=nvim
+export VISUAL=nvim
+
 alias ls='ls --color=auto'
 alias ll='ls -l'
 alias la='ls -Al'
