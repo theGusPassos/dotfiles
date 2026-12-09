@@ -10,3 +10,6 @@ CursorShape=1
 Command=/usr/bin/zsh
 Name=my custom
 Parent=FALLBACK/
+
+[Scrolling]
+ScrollBarPosition=2
