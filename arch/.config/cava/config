@@ -1,0 +1,15 @@
+[general]
+bar_width = 2
+bar_spacing = 1
+
+[input]
+# This machine runs PulseAudio, not pipewire-pulse; cava's default PipeWire input fails here.
+method = pulse
+source = auto
+
+[color]
+gradient = 1
+gradient_count = 3
+gradient_color_1 = '#7aa2f7'
+gradient_color_2 = '#bb9af7'
+gradient_color_3 = '#f7768e'

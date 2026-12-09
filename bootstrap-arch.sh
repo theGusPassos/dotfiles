@@ -4,7 +4,7 @@ set -euo pipefail
 cd "$(dirname "$0")"
 
 sudo pacman -S --needed --noconfirm git zsh curl base-devel zsh-syntax-highlighting \
-  kvantum fastfetch imagemagick ttf-victor-mono-nerd papirus-icon-theme
+  kvantum fastfetch btop cava imagemagick ttf-victor-mono-nerd papirus-icon-theme
 
 if ! command -v yay >/dev/null; then
   tmp="$(mktemp -d)"
