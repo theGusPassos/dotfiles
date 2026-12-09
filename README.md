@@ -14,7 +14,7 @@ mac/      zsh, AeroSpace, DevPod, Terminal.app profile
 
 ### Arch
 
-On a fresh install, run the bootstrap script. Only bash is guaranteed to exist at that point; the script installs `git`, `zsh` and `curl`, runs the zsh installer, and sets zsh as your login shell.
+On a fresh install, run the bootstrap script. Only bash is guaranteed to exist at that point; the script installs `git`, `zsh`, `curl`, the rice's packages and `yay` (for the AUR ones), runs the zsh installer, and sets zsh as your login shell.
 
 ```sh
 git clone git@github.com:theGusPassos/dotfiles.git ~/dotfiles

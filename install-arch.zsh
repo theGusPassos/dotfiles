@@ -13,6 +13,11 @@ else
   echo "✅ Oh My Zsh already installed."
 fi
 
+for plugin in zsh-autosuggestions zsh-history-substring-search; do
+  pluginDir="$HOME/.oh-my-zsh/custom/plugins/$plugin"
+  [ -d "$pluginDir" ] || git clone --depth 1 "https://github.com/zsh-users/$plugin" "$pluginDir"
+done
+
 dotfilesDir="$(pwd)"
 timestamp="$(date +%Y-%m-%d-%H%M)"
 
