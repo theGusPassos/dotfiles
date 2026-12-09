@@ -4,7 +4,7 @@ SAVEHIST=1000
 
 # oh-my-zsh configuration
 export ZSH="$HOME/.oh-my-zsh"
-ZSH_THEME="eastwood"
+ZSH_THEME="tokyo"
 plugins=(
     git
     emotty
@@ -55,3 +55,6 @@ source /home/gus/.oh-my-zsh/custom/plugins/zsh-history-substring-search/zsh-hist
 bindkey '^[k' history-substring-search-up
 bindkey '^[j' history-substring-search-down
 bindkey '^F' autosuggest-accept
+
+# Skip in tmux panes so agent sessions stay clean
+if [[ -z $TMUX ]]; then fastfetch; fi
