@@ -141,6 +141,9 @@ menuFont=Noto Sans,11,-1,5,400,0,0,0,0,0,0,0,0,0,0,1
 smallestReadableFont=Noto Sans,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1
 toolBarFont=Noto Sans,11,-1,5,400,0,0,0,0,0,0,0,0,0,0,1
 
+[Icons]
+Theme=Papirus-Dark
+
 [KDE]
 AnimationDurationFactor=1
 LookAndFeelPackage=org.kde.breezetwilight.desktop
