@@ -9,6 +9,9 @@ Name_3=shortcuts
 Number=4
 Rows=1
 
+[Effect-kwin4_effect_geometry_change]
+Duration=170
+
 [Effect-shakecursor]
 Magnification=2
 
@@ -27,6 +30,7 @@ kinetic_maximizeEnabled=true
 kinetic_scaleEnabled=true
 kinetic_squashEnabled=true
 krohnkiteEnabled=true
+kwin4_effect_geometry_changeEnabled=true
 kwin4_effect_shapecornersEnabled=true
 maximizeEnabled=false
 minimizeallEnabled=true
@@ -39,7 +43,7 @@ squashEnabled=false
 translucencyEnabled=true
 
 [Round-Corners]
-ActiveOutlineAlpha=180
+ActiveOutlineAlpha=140
 DisableOutlineTile=false
 InactiveCornerRadius=10
 InactiveOutlineThickness=0
