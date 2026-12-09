@@ -29,7 +29,7 @@ setopt notify
 autoload -Uz compinit
 compinit
 
-export PATH="$HOME/bin:$PATH:/usr/share/dotnet/:/usr/share/lua/bin:/usr/local/bin/lein:/home/gus/.dotnet/tools:/opt/homebrew/opt/php@8.4/bin:$HOME/go/bin/:$HOME/.local/bin"
+export PATH="$HOME/bin:$PATH:/usr/share/dotnet/:/usr/share/lua/bin:/usr/local/bin/lein:$HOME/.dotnet/tools:/opt/homebrew/opt/php@8.4/bin:$HOME/go/bin/:$HOME/.local/bin"
 
 export EDITOR=nvim
 export VISUAL=nvim

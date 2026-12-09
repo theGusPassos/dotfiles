@@ -24,12 +24,11 @@ bindkey -v
 autoload -Uz compinit
 compinit
 
-export PATH="$HOME/bin:$PATH:/usr/share/dotnet/:/home/gus/.local/bin:/usr/share/lua/bin:/usr/local/bin/lein:/home/gus/.dotnet/tools:$HOME/go/bin"
-
 # Android SDK (installed by Android Studio)
 export ANDROID_HOME="$HOME/Android/Sdk"
-export PATH="$PATH:$ANDROID_HOME/emulator:$ANDROID_HOME/platform-tools"
 export JAVA_HOME="/opt/android-studio/jbr"
+
+export PATH="$HOME/bin:$PATH:/usr/share/dotnet/:$HOME/.local/bin:/usr/share/lua/bin:/usr/local/bin/lein:$HOME/.dotnet/tools:$HOME/go/bin:$ANDROID_HOME/emulator:$ANDROID_HOME/platform-tools"
 
 export EDITOR=nvim
 export VISUAL=nvim
@@ -43,14 +42,14 @@ alias mv='mv -vi'
 alias cpv='rsync -avh --info=progress2'
 alias vi='nvim'
 
-alias projects='cd /home/gus/projects'
-alias games='cd /home/gus/projects/games'
+alias projects='cd $HOME/projects'
+alias games='cd $HOME/projects/games'
 
 zstyle ':completion:*' matcher-list 'm:{a-zA-Z}={A-Za-z}'
 
 source $ZSH/oh-my-zsh.sh
 source /usr/share/zsh/plugins/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
-source /home/gus/.oh-my-zsh/custom/plugins/zsh-history-substring-search/zsh-history-substring-search.zsh
+source $HOME/.oh-my-zsh/custom/plugins/zsh-history-substring-search/zsh-history-substring-search.zsh
 
 bindkey '^[k' history-substring-search-up
 bindkey '^[j' history-substring-search-down
