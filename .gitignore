@@ -1,0 +1,2 @@
+# Konsole writes these into the symlinked folder; personal and machine-specific
+arch/.local/share/konsole/bookmarks.xml*
