@@ -1,6 +1,6 @@
 [Appearance]
-ColorScheme=Nordic
-Font=Victor Mono SemiBold,16,-1,5,600,0,0,0,0,0,0,0,0,0,0,1,Regular
+ColorScheme=TokyoNight
+Font=VictorMono Nerd Font Mono,13,-1,5,600,0,0,0,0,0,0,0,0,0,0,1,SemiBold
 UseFontBrailleChararacters=false
 
 [Cursor Options]
