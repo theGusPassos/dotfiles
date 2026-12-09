@@ -78,6 +78,19 @@ link_file "common/.gitconfig" ".gitconfig"
 link_files_in_folder "arch/.config" ".config"
 link_folder "arch/.local/share/kwin/scripts/krohnkite" ".local/share/kwin/scripts/krohnkite"
 link_folder "arch/.local/share/konsole" ".local/share/konsole"
+link_file "arch/.oh-my-zsh/custom/themes/tokyo.zsh-theme" ".oh-my-zsh/custom/themes/tokyo.zsh-theme"
+link_folder "arch/.config/fastfetch" ".config/fastfetch"
+link_folder "arch/.config/Kvantum" ".config/Kvantum"
+link_folder "arch/.local/share/plasma/desktoptheme/Tokyo-Night" ".local/share/plasma/desktoptheme/Tokyo-Night"
+link_folder "arch/.local/share/plasma/plasmoids/com.gus.workspaces" ".local/share/plasma/plasmoids/com.gus.workspaces"
+link_files_in_folder "arch/.local/share/color-schemes" ".local/share/color-schemes"
+link_folder "arch/.local/share/kwin/effects" ".local/share/kwin/effects"
 
 echo "✅ All symlinks created successfully."
+
+# Needs a running Plasma session; on a fresh install that comes after this script.
+wallpaper="${dotfilesDir}/common/wallpapers/shibuya-night-vertical-3440x1440.png"
+if ! { pgrep -x plasmashell >/dev/null && plasma-apply-wallpaperimage "$wallpaper"; }; then
+  echo "🖼️ After logging into Plasma, run: plasma-apply-wallpaperimage $wallpaper"
+fi
 

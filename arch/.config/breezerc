@@ -1,0 +1,11 @@
+[Common]
+OutlineEnabled=false
+OutlineIntensity=OutlineOff
+RoundedCorners=false
+ShadowColor=255,0,4
+ShadowSize=ShadowNone
+ShadowStrength=250
+
+[Style]
+MenuItemDrawStrongFocus=false
+MenuOpacity=50

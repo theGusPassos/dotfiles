@@ -1,0 +1,12 @@
+[General]
+Order=konsole-focus-opacity
+
+[konsole-focus-opacity]
+Description=Konsole focus opacity
+opacityactive=100
+opacityactiverule=2
+opacityinactive=80
+opacityinactiverule=2
+wmclass=konsole
+wmclasscomplete=false
+wmclassmatch=2

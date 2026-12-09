@@ -47,12 +47,17 @@ Run both install scripts **from the repo root**: they use `$(pwd)` as the source
 | `arch/.config/*` (every file) | `~/.config/` | ✓ | |
 | `arch/.local/share/konsole` | `~/.local/share/konsole` | ✓ | |
 | `arch/.local/share/kwin/scripts/krohnkite` | `~/.local/share/kwin/scripts/krohnkite` | ✓ | |
+| `arch/.local/share/kwin/effects` | `~/.local/share/kwin/effects` | ✓ | |
+| `arch/.oh-my-zsh/custom/themes/tokyo.zsh-theme` | same path in `~` | ✓ | |
+| `arch/.config/fastfetch`, `arch/.config/Kvantum` | `~/.config/` | ✓ | |
+| `arch/.local/share/plasma/{desktoptheme/Tokyo-Night,plasmoids/com.gus.workspaces}` | same path in `~` | ✓ | |
+| `arch/.local/share/color-schemes/*` | `~/.local/share/color-schemes/` | ✓ | |
 | `mac/.zshrc` | `~/.zshrc` | | ✓ |
 | `mac/.aerospace.toml` | `~/.aerospace.toml` | | ✓ |
 | `mac/.devpod/personal.devpod.yaml` | `~/.devpod/personal.devpod.yaml` | | ✓ |
 
 These are not linked automatically and have to be applied by hand:
 - the oh-my-posh theme
-- the wallpaper
+- the wallpaper on Mac (on Arch, `install-arch.zsh` sets it when Plasma is running)
 - `mac/.terminal-settings.plist`
 
