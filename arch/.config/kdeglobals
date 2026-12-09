@@ -137,7 +137,7 @@ ColorSchemeHash=9980f09638f2f885144ced7c6086ae56addf7c8c
 UseSystemBell=true
 
 [KDE]
-AnimationDurationFactor=0
+AnimationDurationFactor=1
 LookAndFeelPackage=org.kde.breezetwilight.desktop
 contrast=4
 frameContrast=0.2
