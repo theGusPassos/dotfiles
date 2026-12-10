@@ -20,7 +20,7 @@ TabletMode=off
 
 [NightColor]
 Active=true
-NightTemperature=5300
+NightTemperature=6500
 
 [Plugins]
 blurEnabled=true
@@ -90,6 +90,10 @@ tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"wi
 tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}
 
 [Tiling][04255fa6-d474-40fb-b315-8a0ee88b96f6][db6adb08-4911-4493-9c17-753f63bf24ae]
+padding=4
+tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}
+
+[Tiling][0fb47f2a-e4df-4dd5-9cbe-3308a0d7220f][]
 padding=4
 tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}
 
