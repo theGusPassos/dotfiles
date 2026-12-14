@@ -28,7 +28,7 @@ compinit
 export ANDROID_HOME="$HOME/Android/Sdk"
 export JAVA_HOME="/opt/android-studio/jbr"
 
-export PATH="$HOME/bin:$PATH:/usr/share/dotnet/:$HOME/.local/bin:/usr/share/lua/bin:/usr/local/bin/lein:$HOME/.dotnet/tools:$HOME/go/bin:$ANDROID_HOME/emulator:$ANDROID_HOME/platform-tools"
+export PATH="$PATH:/usr/share/dotnet/:$HOME/.local/bin:/usr/share/lua/bin:/usr/local/bin/lein:$HOME/.dotnet/tools:$HOME/go/bin:$ANDROID_HOME/emulator:$ANDROID_HOME/platform-tools:$HOME/bin"
 
 export EDITOR=nvim
 export VISUAL=nvim
