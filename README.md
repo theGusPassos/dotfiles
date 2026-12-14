@@ -73,7 +73,6 @@ A real file already at a target is moved to `<file>.<timestamp>`; an old symlink
 | `arch/.local/share/color-schemes/*` | `~/.local/share/color-schemes/` | ✓ | |
 | `mac/.zshrc` | `~/.zshrc` | | ✓ |
 | `mac/.aerospace.toml` | `~/.aerospace.toml` | | ✓ |
-| `mac/.devpod/personal.devpod.yaml` | `~/.devpod/personal.devpod.yaml` | | ✓ |
 
 </details>
 
