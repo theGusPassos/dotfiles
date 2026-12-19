@@ -211,8 +211,24 @@ popupWidth=699
 [Containments][21][Applets][91][Configuration][General]
 favoritesPortedToKAstats=true
 
+[Containments][21][Applets][93]
+immutability=1
+plugin=plasmusic-toolbar
+
+[Containments][21][Applets][93][Configuration]
+popupHeight=409
+popupWidth=236
+
+[Containments][21][Applets][94]
+immutability=1
+plugin=org.kde.plasma.panelspacer
+
+[Containments][21][Applets][94][Configuration][General]
+expanding=false
+length=32
+
 [Containments][21][General]
-AppletOrder=91;28;27;89;90;24;44;26;31;86;30;87
+AppletOrder=91;28;27;89;90;94;93;24;44;26;31;86;30;87
 
 [Containments][45]
 activityId=
