@@ -4,7 +4,7 @@ My Arch and macOS setup. The install scripts symlink everything into `$HOME`, so
 
 On Arch it's Tokyo Night on KDE Plasma, tiled, with a purple accent and window animations.
 
-<img src="assets/desktop.jpg" alt="Tiled desktop: cava, btop and fastfetch in Konsole">
+<img src="assets/desktop.png" alt="Tiled desktop: cava, btop and fastfetch in Konsole">
 
 ```
 gus@gus-linux
