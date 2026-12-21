@@ -1,0 +1,7 @@
+[General]
+background=assets/newbackground.jpg
+accentColor=#bb9af7
+autoColor=false
+use24HourClock=true
+backgroundColor=#1a1b26
+textColor=#c0caf5
