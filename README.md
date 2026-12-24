@@ -23,7 +23,7 @@ icons    Papirus-Dark
 ```
 <img src="assets/colors.svg" alt="Tokyo Night terminal colors">
 
-Built on [Plasma-Tokyo-Night](https://github.com/Jayy-Dev/Plasma-Tokyo-Night), [Kvantum-Tokyo-Night](https://github.com/0xsch1zo/Kvantum-Tokyo-Night), [Krohnkite](https://github.com/anametologin/krohnkite), the [Kinetic](https://github.com/gurrgur/kwin-effects-kinetic) and [Geometry Change](https://github.com/peterfajdiga/kwin4_effect_geometry_change) animations, [KDE-Rounded-Corners](https://github.com/matinlotfali/KDE-Rounded-Corners), the [Simp1e](https://gitlab.com/cursors/simp1e) cursor and [Victor Mono](https://github.com/ryanoasis/nerd-fonts). Konsole uses the [Tokyo Night](https://github.com/tokyo-night/tokyo-night-vscode-theme) palette. The wallpaper is stitched from Wikimedia Commons photos ([credits](common/wallpapers/shibuya-night-CREDITS.txt)). The workspaces widget in the panel is mine.
+Built on [Plasma-Tokyo-Night](https://github.com/Jayy-Dev/Plasma-Tokyo-Night), [Kvantum-Tokyo-Night](https://github.com/0xsch1zo/Kvantum-Tokyo-Night), [Krohnkite](https://github.com/anametologin/krohnkite), [Plasma Control Hub](https://github.com/zayronxio/Plasma-Control-Hub), [PlasMusic Toolbar](https://github.com/ccatterina/plasmusic-toolbar), the [Kinetic](https://github.com/gurrgur/kwin-effects-kinetic) and [Geometry Change](https://github.com/peterfajdiga/kwin4_effect_geometry_change) animations, [KDE-Rounded-Corners](https://github.com/matinlotfali/KDE-Rounded-Corners), the [Simp1e](https://gitlab.com/cursors/simp1e) cursor and [Victor Mono](https://github.com/ryanoasis/nerd-fonts). Konsole uses the [Tokyo Night](https://github.com/tokyo-night/tokyo-night-vscode-theme) palette. The wallpaper is stitched from Wikimedia Commons photos ([credits](common/wallpapers/shibuya-night-CREDITS.txt)). The workspaces widget in the panel is mine.
 
 ## Install
 
@@ -69,7 +69,7 @@ A real file already at a target is moved to `<file>.<timestamp>`; an old symlink
 | `arch/.local/share/konsole` | `~/.local/share/konsole` | ✓ | |
 | `arch/.local/share/kwin/scripts/krohnkite` | `~/.local/share/kwin/scripts/krohnkite` | ✓ | |
 | `arch/.local/share/kwin/effects` | `~/.local/share/kwin/effects` | ✓ | |
-| `arch/.local/share/plasma/{desktoptheme/Tokyo-Night,plasmoids/com.gus.workspaces}` | same path in `~` | ✓ | |
+| `arch/.local/share/plasma/{desktoptheme/Tokyo-Night,plasmoids/{com.gus.workspaces,Plasma.Control.Hub,plasmusic-toolbar}}` | same path in `~` | ✓ | |
 | `arch/.local/share/color-schemes/*` | `~/.local/share/color-schemes/` | ✓ | |
 | `mac/.zshrc` | `~/.zshrc` | | ✓ |
 | `mac/.aerospace.toml` | `~/.aerospace.toml` | | ✓ |

@@ -90,6 +90,8 @@ link_folder "arch/.config/btop" ".config/btop"
 link_folder "arch/.config/cava" ".config/cava"
 link_folder "arch/.local/share/plasma/desktoptheme/Tokyo-Night" ".local/share/plasma/desktoptheme/Tokyo-Night"
 link_folder "arch/.local/share/plasma/plasmoids/com.gus.workspaces" ".local/share/plasma/plasmoids/com.gus.workspaces"
+link_folder "arch/.local/share/plasma/plasmoids/Plasma.Control.Hub" ".local/share/plasma/plasmoids/Plasma.Control.Hub"
+link_folder "arch/.local/share/plasma/plasmoids/plasmusic-toolbar" ".local/share/plasma/plasmoids/plasmusic-toolbar"
 link_files_in_folder "arch/.local/share/color-schemes" ".local/share/color-schemes"
 link_folder "arch/.local/share/kwin/effects" ".local/share/kwin/effects"
 
